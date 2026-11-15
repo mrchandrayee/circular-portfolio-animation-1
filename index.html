@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#dce3f5">
+<title>Circular Portfolio Animation</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="heading"><h1>Circular Portfolio Animation</h1><p>A rotating 3D portfolio book · Interactive demo</p></header>
+<main>
+  <div class="scene" aria-label="Interactive circular portfolio">
+    <div class="book" id="book">
+      <section class="spread inside" aria-label="Portfolio information">
+        <article class="page left-page">
+          <section class="info-block about">
+            <h2>About Me</h2>
+            <p>I'm a skilled, highly interactive, and creative digital experiences using modern web technologies.</p>
+            <div class="chips"><span>UI/UX</span><span>Web Design</span><span>Creative</span><span>Frontend</span></div>
+          </section>
+          <section class="info-block experience">
+            <h2>Experience</h2>
+            <div class="entry"><b>Senior Developer</b><small>TechCorp | 2021 - Present</small></div>
+            <div class="entry"><b>UI Designer</b><small>Studio Design | 2019 - 2021</small></div>
+          </section>
+        </article>
+        <article class="page right-page">
+          <section class="info-block projects">
+            <h2>Projects</h2>
+            <div class="project"><i></i><div><b>Eco-Dashboard</b><small>Sustainability platform</small></div></div>
+            <div class="project dark"><i></i><div><b>GreenStore</b><small>E-commerce platform</small></div></div>
+          </section>
+          <section class="info-block contact">
+            <h2>Let's Talk</h2>
+            <p>I'm currently available for freelance projects and open to new opportunities.</p>
+            <a class="email" href="mailto:hello@example.com">Email Me</a>
+          </section>
+        </article>
+      </section>
+      <section class="cover front" aria-label="Portfolio cover">
+        <div class="profile">
+          <div class="avatar">NM</div><h2>Nilesh M</h2><p>Frontend Engineer</p>
+          <button class="open-book" id="openBook" type="button">Tap to open</button>
+        </div>
+      </section>
+      <section class="cover back" aria-label="Thank you page">
+        <div class="profile thanks">
+          <div class="avatar">NM</div><h2>Thank You</h2><p>For exploring my portfolio.</p>
+          <button class="open-book" id="reopenBook" type="button">View again</button>
+        </div>
+      </section>
+    </div>
+  </div>
+  <nav class="controls" aria-label="Portfolio controls">
+    <button id="prev" type="button" aria-label="Previous page">‹</button>
+    <span id="status" aria-live="polite">Cover · 1 / 3</span>
+    <button id="next" type="button" aria-label="Next page">›</button>
+  </nav>
+  <p class="hint">Click “Tap to open” or use the arrows to rotate the portfolio.</p>
+</main>
+<footer>Built with HTML, CSS 3D transforms and vanilla JavaScript</footer>
+<script src="script.js"></script>
+</body></html>
